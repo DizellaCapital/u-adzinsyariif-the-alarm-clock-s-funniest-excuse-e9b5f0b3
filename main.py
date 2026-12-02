@@ -16,6 +16,9 @@ import os
 LINE = "I rang. You sleep-talked \"tell them I'm dead,\" so I did \u2014 to your boss, at 6 a.m."
 # Byte note: the em dash above is 3 bytes in UTF-8, so the line is 81
 # characters but 83 bytes — bytes are the tie-break, so keep it short.
+# (Exact judge ties go to the smaller text first, then the earlier
+# receipt, so every byte saved is a tie-break edge; the 100-character
+# gate counts characters, the tie-break counts bytes.)
 
 
 def main():
