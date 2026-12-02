@@ -19,3 +19,5 @@ The clock's excuse, first-person: it did ring, the owner sleep-talked an order, 
 ```sh
 python3 main.py
 ```
+
+Tie-break: exact judge ties go to the smaller text first, then to the earlier receipt — the entry is 81 characters / 83 bytes, submitted well before the R1 cutoff.
